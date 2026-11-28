@@ -34,7 +34,7 @@
   },
   "overrides": {
     "next": {
-      "postcss": "8.5.20"
+      "postcss": "8.5.34"
     }
   },
   "devDependencies": {
